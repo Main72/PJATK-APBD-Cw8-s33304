@@ -1,0 +1,6 @@
+@cw8_HostAddress = http://localhost:5294
+
+GET {{cw8_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
